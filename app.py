@@ -268,7 +268,7 @@ if uploaded_files:
                     st.download_button(
                         label="💾 Télécharger Import_Caisse.xlsx",
                         data=f.read(),
-                        file_name="Import_Caisse.xlsx",
+                        file_name=f"Import_Caisse_{date_caisse_affichage().replace('/', '.')}.xlsx",
                         mime="application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
                         type="primary"
                     )
